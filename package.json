@@ -1,0 +1,18 @@
+{
+  "name": "harvee-qa-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Automation assessment: Sauce Demo manual and automated test suites",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --workers=1",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report reports/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^20.19.43",
+    "dotenv": "^18.0.10",
+    "typescript": "^5.9.3"
+  }
+}
