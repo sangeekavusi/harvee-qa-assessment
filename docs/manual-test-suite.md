@@ -63,3 +63,11 @@ Application: [Sauce Demo](https://www.saucedemo.com). Users and the shared passw
 - **Manual:** usability, accessibility, layout on different screens, and exploratory testing, because they need human judgement.
 
 **Biggest remaining risk:** the demo has no real payment, stock or order record. The tests prove the thank-you page appears, not that an order was saved or charged correctly. I would ask the client for access to order data or an API to check this before go-live.
+
+## 5. Problems found on the site
+
+| Case | What happens | Expected | Status |
+|---|---|---|---|
+| TC19 | A cart with the Bike Light and the Fleece Jacket shows `Item total: $59.980000000000004` | `Item total: $59.98` | Bug: the amount is not rounded |
+| TC16 | A postal code of only spaces is accepted and the overview page opens | "Postal Code is required" | To confirm with the product owner (Q1) |
+| TC18 | Checkout can be started with an empty cart | Checkout cannot be started | To confirm with the product owner (Q2) |

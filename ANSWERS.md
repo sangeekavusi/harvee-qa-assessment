@@ -2,7 +2,7 @@
 
 ## B1. Review of the AI-generated test
 
-**Main problem:** the test is called "cart total is correct" but never checks that the total is correct. `toBeTruthy()` passes for any text, even `Total: $0.00`. I made the site subtract the tax instead of adding it: the page showed `$27.59` instead of `$32.39`, and this test still passed.
+**Main problem:** the test is called "cart total is correct" but never checks that the total is correct. `toBeTruthy()` passes for any text, even `Total: $0.00`. As a check, I used AI to make the site subtract the tax instead of adding it: the page showed `$27.59` instead of `$32.39`, and this test still passed.
 
 | # | Problem | Why it matters | Fix |
 |---|---|---|---|
